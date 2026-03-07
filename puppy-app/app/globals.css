@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* On définit nos styles de base directement ici */
+body {
+  background-color: #f8fafc; /* Fond clair très léger */
+  color: #0f172a; /* Texte foncé très lisible */
+}
